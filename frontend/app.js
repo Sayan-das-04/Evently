@@ -1,6 +1,4 @@
-
-
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://evently-backend-4ded.onrender.com";
 
 const searchForm = document.getElementById("searchForm");
 const eventSearch = document.getElementById("eventSearch");
@@ -24,7 +22,6 @@ const navbarMenu = document.getElementById("navbarMenu");
 const menuToggle = document.getElementById("menuToggle");
 const favoritesNav = document.getElementById("favoritesNav");
 const emptyState = document.getElementById("emptyState");
-
 
 let currentEvents = [];
 
@@ -69,7 +66,6 @@ function escapeHTML(value) {
       })[character],
   );
 }
-
 
 function safeURL(value) {
   if (typeof value !== "string" || !value.trim()) {
@@ -521,7 +517,6 @@ sections.forEach((section) => observer.observe(section));
 
 // INITIALIZE
 updateFavorites();
-
 
 const categoryPills = document.querySelectorAll(".category-pill");
 
