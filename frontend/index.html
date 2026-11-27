@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Evently | Discover Extraordinary Experiences</title>
+
+    <meta
+      name="description"
+      content="Discover concerts, festivals, comedy shows and extraordinary events near you with Evently."
+    />
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- nav -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <span class="brand-icon">
+            <i class="fas fa-ticket"></i>
+          </span>
+          Evently<span class="brand-dot">.</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#events">Explore</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#categories">Categories</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="nav-favorites" id="favoritesNav">
+              <i class="far fa-heart"></i>
+              <span>Favorites</span>
+              <span class="favorite-count" id="favoriteCount">0</span>
+            </button>
+
+            <a href="#events" class="nav-cta">
+              Explore Events
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- mainbody -->
+    <header class="hero-section" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="live-dot"></span>
+            DISCOVER YOUR NEXT EXPERIENCE
+          </div>
+
+          <h1>
+            Life is better<br />
+            <span>experienced.</span>
+          </h1>
+
+          <p class="hero-description">
+            Discover unforgettable concerts, festivals, experiences and events
+            happening around you.
+          </p>
+
+          <!-- SEARCH -->
+          <form id="searchForm" class="hero-search">
+            <div class="search-input">
+              <i class="fas fa-magnifying-glass"></i>
+
+              <input
+                type="text"
+                id="eventSearch"
+                placeholder="What are you looking for?"
+                required
+              />
+            </div>
+
+            <div class="search-divider"></div>
+
+            <div class="location-input">
+              <i class="fas fa-location-dot"></i>
+
+              <input
+                type="text"
+                id="eventLocation"
+                value="Kolkata"
+                placeholder="Location"
+                required
+              />
+            </div>
+
+            <button type="submit" class="search-button">
+              Search Events
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </form>
+
+          <!-- poupular -->
+          <div class="popular-searches">
+            <span>Popular:</span>
+
+            <button type="button" data-query="Music concerts">Music</button>
+
+            <button type="button" data-query="Comedy shows">Comedy</button>
+
+            <button type="button" data-query="Technology events">
+              Technology
+            </button>
+
+            <button type="button" data-query="Food festivals">Food</button>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div>
+            <div class="hero-rating">
+              <i class="fas fa-star"></i>
+              Discover something amazing
+            </div>
+
+            <span>Find experiences worth remembering.</span>
+          </div>
+
+          <a href="#events" class="scroll-indicator">
+            SCROLL TO EXPLORE
+            <i class="fas fa-arrow-down"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HORIZONTAL CATEGORY NAVIGATION -->
+    <section class="category-navigation" id="category-navigation">
+      <div class="category-track">
+        <button class="category-pill active" data-query="Popular events">
+          <span class="category-thumb">✨</span>
+          All Events
+        </button>
+
+        <button class="category-pill" data-query="Festivals">
+          <span class="category-thumb">🎪</span>
+          Festivals
+        </button>
+
+        <button class="category-pill" data-query="Business networking events">
+          <span class="category-thumb">💼</span>
+          Business
+        </button>
+
+        <button class="category-pill" data-query="Food and drink events">
+          <span class="category-thumb">🍔</span>
+          Food & Drink
+        </button>
+
+        <button
+          class="category-pill"
+          data-query="Fun activities and experiences"
+        >
+          <span class="category-thumb">🎮</span>
+          Fun Things
+        </button>
+
+        <button class="category-pill" data-query="Live music gigs">
+          <span class="category-thumb">🎸</span>
+          Gigs
+        </button>
+
+        <button class="category-pill" data-query="Club nights and parties">
+          <span class="category-thumb">🎧</span>
+          Club Nights
+        </button>
+
+        <button class="category-pill" data-query="Music concerts">
+          <span class="category-thumb">🎵</span>
+          Music
+        </button>
+
+        <button class="category-pill" data-query="Dating events">
+          <span class="category-thumb">❤️</span>
+          Dating
+        </button>
+
+        <button class="category-pill" data-query="Comedy shows">
+          <span class="category-thumb">😂</span>
+          Comedy
+        </button>
+
+        <button class="category-pill" data-query="Arts and performances">
+          <span class="category-thumb">🎭</span>
+          Arts & Performance
+        </button>
+
+        <button class="category-pill" data-query="Classes and workshops">
+          <span class="category-thumb">📚</span>
+          Classes
+        </button>
+
+        <button class="category-pill" data-query="Sports and fitness events">
+          <span class="category-thumb">⚽</span>
+          Sports & Fitness
+        </button>
+
+        <button class="category-pill" data-query="Podcasts and live recordings">
+          <span class="category-thumb">🎙️</span>
+          Podcast
+        </button>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section section-padding" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">EXPLORE BY INTEREST</span>
+            <h2>Find your <span>vibe.</span></h2>
+            <p>Whatever you're into, there's something waiting for you.</p>
+          </div>
+
+          <a href="#events" class="text-link">
+            Explore all
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <button
+              class="category-card music-card"
+              data-query="Music concerts"
+            >
+              <span class="category-icon">
+                <i class="fas fa-music"></i>
+              </span>
+
+              <div>
+                <h4>Music</h4>
+                <p>Feel the rhythm</p>
+              </div>
+
+              <i class="fas fa-arrow-up-right-from-square category-arrow"></i>
+            </button>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <button class="category-card comedy-card" data-query="Comedy shows">
+              <span class="category-icon">
+                <i class="fas fa-masks-theater"></i>
+              </span>
+
+              <div>
+                <h4>Comedy</h4>
+                <p>Laugh out loud</p>
+              </div>
+
+              <i class="fas fa-arrow-up-right-from-square category-arrow"></i>
+            </button>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <button
+              class="category-card tech-card"
+              data-query="Technology events"
+            >
+              <span class="category-icon">
+                <i class="fas fa-microchip"></i>
+              </span>
+
+              <div>
+                <h4>Technology</h4>
+                <p>Explore the future</p>
+              </div>
+
+              <i class="fas fa-arrow-up-right-from-square category-arrow"></i>
+            </button>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <button class="category-card food-card" data-query="Food festivals">
+              <span class="category-icon">
+                <i class="fas fa-utensils"></i>
+              </span>
+
+              <div>
+                <h4>Food</h4>
+                <p>Taste something new</p>
+              </div>
+
+              <i class="fas fa-arrow-up-right-from-square category-arrow"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="events-section section-padding" id="events">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">CURATED FOR YOU</span>
+            <h2>Upcoming <span>events.</span></h2>
+            <p>Discover experiences happening around your city.</p>
+          </div>
+        </div>
+
+        <!-- FILTERS -->
+        <div class="event-filters">
+          <div class="filter-group">
+            <label for="categoryFilter">Category</label>
+
+            <select id="categoryFilter">
+              <option value="">All Categories</option>
+              <option value="Music">Music</option>
+              <option value="Comedy">Comedy</option>
+              <option value="Technology">Technology</option>
+              <option value="Food">Food</option>
+              <option value="Sports">Sports</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="dateFilter">Date</label>
+
+            <select id="dateFilter">
+              <option value="">Any Date</option>
+              <option value="today">Today</option>
+              <option value="tomorrow">Tomorrow</option>
+              <option value="this weekend">This Weekend</option>
+              <option value="next week">Next Week</option>
+            </select>
+          </div>
+
+          <button type="button" id="clearFilters" class="clear-filters">
+            <i class="fas fa-rotate-left"></i>
+            Reset Filters
+          </button>
+        </div>
+
+        <div class="event-status" id="eventStatus">
+          Search for events to discover your next experience.
+        </div>
+
+        <div class="row" id="eventGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <i class="far fa-calendar-xmark"></i>
+
+          <h3>No events found</h3>
+
+          <p>Try another search or change your filters.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section class="favorites-section section-padding" id="favorites">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">YOUR COLLECTION</span>
+            <h2>Saved <span>experiences.</span></h2>
+            <p>All your favorite events in one place.</p>
+          </div>
+        </div>
+
+        <div class="row" id="favoritesGrid"></div>
+
+        <div class="empty-state" id="favoritesEmpty">
+          <i class="far fa-heart"></i>
+
+          <h3>Your wishlist is waiting</h3>
+
+          <p>Save an event by clicking the heart icon.</p>
+
+          <a href="#events" class="primary-button">
+            Explore Events
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-section">
+      <div class="container">
+        <div class="promo-content">
+          <span class="section-label">MAKE IT MEMORABLE</span>
+
+          <h2>
+            Don't just exist.<br />
+            <span>Experience life.</span>
+          </h2>
+
+          <p>Your next unforgettable memory is just one event away.</p>
+
+          <a href="#events" class="primary-button">
+            Find Your Next Event
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section-padding" id="about">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="about-image">
+              <img
+                src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1000"
+                alt="People attending an event"
+              />
+
+              <div class="about-image-caption">
+                <i class="fas fa-sparkles"></i>
+                Every experience tells a story.
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="about-content">
+              <span class="section-label">ABOUT EVENTLY</span>
+
+              <h2>
+                Life happens<br />
+                <span>outside your routine.</span>
+              </h2>
+
+              <p>
+                Evently helps you discover concerts, festivals, workshops,
+                comedy shows and other experiences. We bring event discovery
+                together in one place so you can spend less time searching and
+                more time experiencing.
+              </p>
+
+              <a href="#events" class="primary-button">
+                Start Exploring
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 mb-4">
+            <a href="#home" class="footer-brand">
+              <i class="fas fa-ticket"></i>
+              Evently<span>.</span>
+            </a>
+
+            <p>Discover extraordinary experiences. Make every moment count.</p>
+          </div>
+
+          <div class="col-lg-2 col-6 mb-4">
+            <h5>Explore</h5>
+
+            <a href="#events">Events</a>
+            <a href="#categories">Categories</a>
+            <a href="#favorites">Favorites</a>
+          </div>
+
+          <div class="col-lg-2 col-6 mb-4">
+            <h5>Company</h5>
+
+            <a href="#about">About</a>
+            <a href="#home">Home</a>
+          </div>
+
+          <div class="col-lg-3 mb-4">
+            <h5>Follow the experience</h5>
+
+            <div class="social-links">
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a
+                href="https://x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+              >
+                <i class="fab fa-x-twitter"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Evently. Made for unforgettable experiences.</p>
+
+          <a href="#home">
+            Back to top
+            <i class="fas fa-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast-message" role="status"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="app.js"></script>
+  </body>
+</html>
