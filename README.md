@@ -23,6 +23,7 @@ Built with HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, and SerpApi, E
 ## 🛠️ Tech Stack
 
 **Frontend**
+
 - HTML5
 - CSS3
 - JavaScript
@@ -30,6 +31,7 @@ Built with HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, and SerpApi, E
 - Font Awesome
 
 **Backend**
+
 - Node.js
 - Express.js
 - SerpApi
@@ -37,9 +39,11 @@ Built with HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, and SerpApi, E
 - dotenv
 
 **API**
+
 - Google Events Search via SerpApi
 
 **Deployment**
+
 - Frontend: Vercel
 - Backend: Render
 
@@ -108,10 +112,10 @@ GET /api/events?q=music&location=Kolkata
 
 **Query Parameters**
 
-| Parameter | Description |
-|---|---|
-| `q` | Event search keyword |
-| `location` | City or location |
+| Parameter  | Description          |
+| ---------- | -------------------- |
+| `q`        | Event search keyword |
+| `location` | City or location     |
 
 Example response:
 
@@ -130,17 +134,17 @@ Example response:
 
 ## 🔐 Environment Variables
 
-| Variable | Description |
-|---|---|
-| `SERPAPI_KEY` | SerpApi authentication key |
+| Variable       | Description                      |
+| -------------- | -------------------------------- |
+| `SERPAPI_KEY`  | SerpApi authentication key       |
 | `FRONTEND_URL` | Allowed frontend origin for CORS |
-| `PORT` | Backend server port |
+| `PORT`         | Backend server port              |
 
 ## 📸 Project Preview
 
 Visit the live application to explore the interface and discover events.
 
-**Live Website:** https://evently-frontend-jz5pzovi4-sayan-das1.vercel.app/
+**Live Website:**https://evently-frontend-jz5pzovi4-sayan-das1.vercel.app/
 
 ## 👨‍💻 Developer
 
